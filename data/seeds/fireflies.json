@@ -1,0 +1,18 @@
+{
+  "kind": "SEED",
+  "question": "Why do fireflies glow?",
+  "title": "Tiny Halloween Lanterns",
+  "provenance": "Codex-authored source-grounded fixture, 2026-11-09; not human-reviewed or dynamically generated",
+  "sources": [
+    {"title": "Synchronous Fireflies — Great Smoky Mountains National Park", "url": "https://www.nps.gov/grsm/learn/nature/fireflies.htm", "checked": "2026-11-09"}
+  ],
+  "lines": [
+    {"speaker": "Flicker", "section": "hook", "text": "Happy tiny Halloween, Glow! My pumpkin hat is ready. But my belly is shining! Did someone put a little light bulb inside me?"},
+    {"speaker": "Glow", "section": "hook", "text": "No light bulb, Flicker! We are fireflies, a kind of beetle. Our bodies can make light. That light helps many fireflies find a mate."},
+    {"speaker": "Flicker", "section": "body", "text": "A beetle with a bright belly! How does my body turn the light on? Is it like the warm lamp beside a pumpkin?"},
+    {"speaker": "Glow", "section": "body", "text": "Inside our light organ, a substance called luciferin meets oxygen. A helper called luciferase helps the change happen. The change gives off light, with very little heat."},
+    {"speaker": "Flicker", "section": "body", "text": "So we make a cool glow! I can flash in the dark without a hot bulb. Do all fireflies blink in the very same way?"},
+    {"speaker": "Glow", "section": "body", "text": "No. Different kinds can have different flash patterns. Some kinds even flash together! We can watch from a path and leave them in their home."},
+    {"speaker": "Flicker", "section": "takeaway", "text": "Here is our bright idea: fireflies make light with a change inside their bodies. Tiny glowing beetles, not tiny light bulbs! Happy gentle Halloween, little science friends!"}
+  ]
+}

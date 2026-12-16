@@ -1,0 +1,13 @@
+{
+  "question": "Why do fireflies glow?",
+  "provenance": "Shot list authored by Waku (Claude) 2026-11-09 for the SEED script; not human-reviewed",
+  "shots": [
+    {"line_index": 0, "framing": "wide", "scene": "patch", "motion": "zoom-in", "description": "Flicker and Glow meet in the pumpkin patch; Flicker's belly is shining"},
+    {"line_index": 1, "framing": "close", "scene": "patch", "motion": "pan-right", "description": "Glow explains that fireflies are beetles that make their own light"},
+    {"line_index": 2, "framing": "close", "scene": "patch", "motion": "zoom-in", "description": "Flicker wonders how a bright belly turns on"},
+    {"line_index": 3, "framing": "medium", "scene": "diagram", "motion": "zoom-in", "description": "Simple picture: luciferin plus oxygen, helped by luciferase, gives cool light"},
+    {"line_index": 4, "framing": "medium", "scene": "patch", "motion": "pan-left", "description": "Flicker flashes happily while Glow smiles"},
+    {"line_index": 5, "framing": "wide", "scene": "meadow", "motion": "pan-right", "description": "Many fireflies flash in patterns over the meadow; the hosts watch from the path"},
+    {"line_index": 6, "framing": "wide", "scene": "finale", "motion": "zoom-out", "description": "Both hosts wave goodbye with pumpkins and friendly bats"}
+  ]
+}
